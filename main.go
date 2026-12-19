@@ -36,7 +36,7 @@ type Profile struct {
 func newProfile() Profile {
 	return Profile{
 		Name:     "Muhammad Hendarto Prawiro Wibowo",
-		Role:     "Go Learner & Aspiring Backend Developer",
+		Role:     "photograper and designer web",
 		Initials: "MHPW",
 		About:    "Halo! Saya sedang belajar photoshoot dan ingin membuat album photoshoot sendiri.",
 
@@ -51,8 +51,8 @@ func newProfile() Profile {
 
 		Projects: []Project{
 			{
-				Title: "Chat Server TCP",
-				Desc:  "Server chat sederhana menggunakan goroutine dan channel.",
+				Title: "LINK PRIBADI JASA PHOTO DAN DESIGN WEB",
+				Desc:  "Server chat sederhana buat menghubungi saya.",
 				URL:   "https://github.com/username/chat-server",
 			},
 			{
@@ -65,15 +65,15 @@ func newProfile() Profile {
 		Links: []Link{
 			{
 				Label: "GitHub",
-				URL:   "https://github.com/username",
+				URL:   "https://github.com/BowoStmik/personal-profil/edit/main/main.go",
 			},
 			{
-				Label: "LinkedIn",
-				URL:   "https://linkedin.com/in/username",
+				Label: "TIKTOK",
+				URL:   "https://www.tiktok.com/@anak_tanjungpinang?_r=1&_t=ZS-9CLmViPYKfM",
 			},
 			{
 				Label: "Email",
-				URL:   "mailto:email@example.com",
+				URL:   "mailto:bowopintar123@gmail.com",
 			}, 
 			{
 				Label: "Instagram"

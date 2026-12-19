@@ -76,7 +76,7 @@ func newProfile() Profile {
 				URL:   "mailto:bowopintar123@gmail.com",
 			}, 
 			{
-				Label: "Instagram"
+				Label: "Instagram", 
 				URL:   "https://www.instagram.com/bangbowok_?gwpx=MXR3N294bG9heTdvcQ==", 
 			},
 		},

@@ -74,6 +74,10 @@ func newProfile() Profile {
 			{
 				Label: "Email",
 				URL:   "mailto:email@example.com",
+			}, 
+			{
+				Label: "Instagram"
+				URL:   "https://www.instagram.com/bangbowok_?gwpx=MXR3N294bG9heTdvcQ==", 
 			},
 		},
 	}

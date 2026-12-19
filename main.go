@@ -37,8 +37,8 @@ func newProfile() Profile {
 	return Profile{
 		Name:     "Muhammad Hendarto Prawiro Wibowo",
 		Role:     "Go Learner & Aspiring Backend Developer",
-		Initials: "RAP",
-		About:    "Halo! Saya sedang belajar Go dan membangun project backend menggunakan Go.",
+		Initials: "MHPW",
+		About:    "Halo! Saya sedang belajar photoshoot dan ingin membuat album photoshoot sendiri.",
 
 		Skills: []string{
 			"Go",
